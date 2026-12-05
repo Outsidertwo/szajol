@@ -1,0 +1,1236 @@
+{
+  
+  "mamarj": {
+    "munkavegzes_helye": "Maglód állomás jobb, Maglód-Rákoshegy jobb",
+    "kikapcsolt_resz": [
+      "Maglód IV., V., Maglód-Rákoshegy jobb",
+      "Maglód Áj, Bpj, Rákoshegy Löj"
+    ],
+    "foldelesi_pontok": [
+      "01330A, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód III. vágány, Maglód-Rákoshegy bal, állomás előtti szakaszolások"
+    ]
+  },
+  "mamarb": {
+    "munkavegzes_helye": "Maglód állomás bal, Maglód-Rákoshegy bal",
+    "kikapcsolt_resz": [
+      "Maglód II., III., Maglód-Rákoshegy bal",
+      "Maglód Áb, Bpb, Rákoshegy Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód IV. vágány, Maglód-Rákoshegy jobb, állomás előtti szakaszolások"
+    ]
+  },
+  "maj": {
+    "munkavegzes_helye": "Maglód állomás",
+    "kikapcsolt_resz": [
+      "Maglód IV., V., Maglód Áj"
+    ],
+    "foldelesi_pontok": [
+      "01408, 02516, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód III. vágány, állomás előtti szakaszolások"
+    ]
+  },
+  "mamagyj": {
+    "munkavegzes_helye": "Maglód állomás jobb, Maglód-Gyömrő jobb",
+    "kikapcsolt_resz": [
+      "Maglód IV., V., Maglód-Gyömrő jobb, Maglód Áj, Löj, Gyömrő Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01408"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód III. vágány, Maglód-Gyömrő bal, állomás előtti szakaszolások"
+    ]
+  },
+  "mab": {
+    "munkavegzes_helye": "Maglód állomás",
+    "kikapcsolt_resz": [
+      "Maglód II., III., Maglód Áb"
+    ],
+    "foldelesi_pontok": [
+      "01407, 02515, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód IV. vágány, állomás előtti szakaszolások"
+    ]
+  },
+  "mamagyb": {
+    "munkavegzes_helye": "Maglód állomás bal, Maglód-Gyömrő bal",
+    "kikapcsolt_resz": [
+      "Maglód II., III., Maglód-Gyömrő bal, Maglód Áb, Löb, Gyömrő Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01407"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód IV. vágány, Maglód-Gyömrő jobb, állomás előtti szakaszolások"
+    ]
+  },
+  "magyj": {
+    "munkavegzes_helye": "Maglód-Gyömrő jobb",
+    "kikapcsolt_resz": [
+      "Maglód-Gyömrő jobb, Maglód Löj, Gyömrő Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01524"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód-Gyömrő bal, állomás előtti szakaszolások"
+    ]
+  },
+    "magyb": {
+    "munkavegzes_helye": "Maglód-Gyömrő bal",
+    "kikapcsolt_resz": [
+      "Maglód-Gyömrő bal, Maglód Löb, Gyömrő Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01525"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Maglód-Gyömrő jobb, állomás előtti szakaszolások"
+    ]
+  },
+    "magygyj": {
+    "munkavegzes_helye": "Gyömrő állomás jobb, Maglód-Gyömrő jobb",
+    "kikapcsolt_resz": [
+      "Gyömrő II., III., Maglód-Gyömrő jobb, Gyömrő Áj, Bpj, Maglód Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő I. vágány, Maglód-Gyömrő bal, állomás előtti szakaszolások"
+    ]
+  },
+    "magygyb": {
+    "munkavegzes_helye": "Gyömrő állomás bal, Maglód-Gyömrő bal",
+    "kikapcsolt_resz": [
+      "Gyömrő I., Maglód-Gyömrő bal",
+      " Gyömrő Áb, Bpb, Maglód Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő II. vágány, Maglód-Gyömrő jobb, állomás előtti szakaszolások"
+    ]
+  },
+    "gyj": {
+    "munkavegzes_helye": "Gyömrő állomás",
+    "kikapcsolt_resz": [
+      "Gyömrő II., III., Gyömrő Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő I. vágány, állomás előtti szakaszolások"
+    ]
+  },
+    "gyb": {
+    "munkavegzes_helye": "Gyömrő állomás",
+    "kikapcsolt_resz": [
+      "Gyömrő I., Gyömrő Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő II. vágány, állomás előtti szakaszolások"
+    ]
+  },
+    "gygymej": {
+    "munkavegzes_helye": "Gyömrő állomás jobb, Gyömrő-Mende jobb",
+    "kikapcsolt_resz": [
+      "Gyömrő II., III., Maglód-Gyömrő jobb, Gyömrő Áj, Löj, Mende Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő I. vágány, Gyömrő-Mende bal, állomás előtti szakaszolások"
+    ]
+  },
+    "gygymeb": {
+    "munkavegzes_helye": "Gyömrő állomás bal, Gyömrő-Mende bal",
+    "kikapcsolt_resz": [
+      "Gyömrő I., Maglód-Gyömrő bal, Gyömrő Áb, Löb, Mende Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő II. vágány, Gyömrő-Mende jobb, állomás előtti szakaszolások"
+    ]
+  },
+    "gymej": {
+    "munkavegzes_helye": "Gyömrő-Mende jobb",
+    "kikapcsolt_resz": [
+      "Gyömrő-Mende jobb, Gyömrő Löj, Mende Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő-Mende bal, állomás előtti szakaszolások"
+    ]
+  },
+  "gymeb": {
+    "munkavegzes_helye": "Gyömrő-Mende bal",
+    "kikapcsolt_resz": [
+      "Gyömrő-Mende bal, Gyömrő Löb, Mende Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Gyömrő-Mende jobb, állomás előtti szakaszolások"
+    ]
+  },
+  "memegyj": {
+    "munkavegzes_helye": "Mende állomás jobb, Gyömrő-Mende jobb",
+    "kikapcsolt_resz": [
+      "Mende IV., V., Gyömrő-Mende jobb, Mende Áj, Bpj, Gyömrő Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende III. vágány, Gyömrő-Mende bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "memegyb": {
+    "munkavegzes_helye": "Mende állomás bal, Gyömrő-Mende bal",
+    "kikapcsolt_resz": [
+      "Mende II., III., Gyömrő-Mende bal, Mende Áb, Bpb, Gyömrő Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende IV. vágány, Gyömrő-Mende jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "mej": {
+    "munkavegzes_helye": "Mende állomás jobb",
+    "kikapcsolt_resz": [
+      "Mende IV., V., Mende Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende III. vágány, állomás előtti szakaszolások"
+    ]
+  },
+
+  "meb": {
+    "munkavegzes_helye": "Mende állomás bal",
+    "kikapcsolt_resz": [
+      "Mende II., III., Mende Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende IV. vágány, állomás előtti szakaszolások"
+    ]
+  },
+
+  "memeyj": {
+    "munkavegzes_helye": "Mende állomás jobb, Mende-Sülysáp jobb",
+    "kikapcsolt_resz": [
+      "Mende IV., V., Mende-Sülysáp jobb, Mende Áj, Löj, Sülysáp Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende III. vágány, Mende-Sülysáp bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "memeyb": {
+    "munkavegzes_helye": "Mende állomás bal, Mende-Sülysáp bal",
+    "kikapcsolt_resz": [
+      "Mende II., III., Mende-Sülysáp bal, Mende Áb, Löb, Sülysáp Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende IV. vágány, Mende-Sülysáp jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "meyj": {
+    "munkavegzes_helye": "Mende-Sülysáp jobb",
+    "kikapcsolt_resz": [
+      "Mende-Sülysáp jobb, Mende Löj, Sülysáp Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende-Sülysáp bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "meyb": {
+    "munkavegzes_helye": "Mende-Sülysáp bal",
+    "kikapcsolt_resz": [
+      "Mende-Sülysáp bal, Mende Löb, Sülysáp Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Mende-Sülysáp jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ymeyj": {
+    "munkavegzes_helye": "Sülysáp állomás jobb, Mende-Sülysáp jobb",
+    "kikapcsolt_resz": [
+      "Sülysáp IV., V., Mende-Sülysáp jobb, Sülysáp Áj, Bpj, Mende Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp III. vágány, Mende-Sülysáp bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ymeyb": {
+    "munkavegzes_helye": "Sülysáp állomás bal, Mende-Sülysáp bal",
+    "kikapcsolt_resz": [
+      "Sülysáp II., III., Mende-Sülysáp bal, Sülysáp Áb, Bpb, Mende Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp IV. vágány, Mende-Sülysáp jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "yj": {
+    "munkavegzes_helye": "Sülysáp állomás jobb",
+    "kikapcsolt_resz": [
+      "Sülysáp IV., V., Sülysáp Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp III. vágány, Sülysáp bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "yb": {
+    "munkavegzes_helye": "Sülysáp állomás bal",
+    "kikapcsolt_resz": [
+      "Sülysáp II., III., Sülysáp Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp IV. vágány, Sülysáp jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "yycj": {
+    "munkavegzes_helye": "Sülysáp állomás jobb, Sülysáp-Tápiószecső jobb",
+    "kikapcsolt_resz": [
+      "Sülysáp IV., V., Mende-Sülysáp jobb, Sülysáp Áj, Löj, Tápiószecső Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp III. vágány, Sülysáp bal, Sülysáp-Tápiószecső bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "yycb": {
+    "munkavegzes_helye": "Sülysáp állomás bal, Sülysáp-Tápiószecső bal",
+    "kikapcsolt_resz": [
+      "Sülysáp II., III., Mende-Sülysáp bal, Sülysáp Áb, Löb, Tápiószecső Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp IV. vágány, Sülysáp jobb, Sülysáp-Tápiószecső jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ycj": {
+    "munkavegzes_helye": "Sülysáp-Tápiószecső jobb",
+    "kikapcsolt_resz": [
+      "Sülysáp-Tápiószecső jobb, Sülysáp Löj, Tápiószecső Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp-Tápiószecső bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ycb": {
+    "munkavegzes_helye": "Sülysáp-Tápiószecső bal",
+    "kikapcsolt_resz": [
+      "Sülysáp-Tápiószecső bal, Sülysáp Löb, Tápiószecső Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Sülysáp-Tápiószecső jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cycj": {
+    "munkavegzes_helye": "Tápiószecső állomás jobb, Sülysáp-Tápiószecső jobb",
+    "kikapcsolt_resz": [
+      "Tápiószecső IV., V., Sülysáp-Tápiószecső jobb, Tápiószecső Áj, Bpj, Sülysáp Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső III. vágány, Tápiószecső bal, Sülysáp-Tápiószecső bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cycb": {
+    "munkavegzes_helye": "Tápiószecső állomás bal, Sülysáp-Tápiószecső bal",
+    "kikapcsolt_resz": [
+      "Tápiószecső II., III., Sülysáp-Tápiószecső bal, Tápiószecső Áb, Bpb, Sülysáp Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső IV. vágány, Tápiószecső jobb, Sülysáp-Tápiószecső jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cj": {
+    "munkavegzes_helye": "Tápiószecső állomás jobb",
+    "kikapcsolt_resz": [
+      "Tápiószecső IV., V., Tápiószecső jobb, Tápiószecső Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső III. vágány, Tápiószecső bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cb": {
+    "munkavegzes_helye": "Tápiószecső állomás bal",
+    "kikapcsolt_resz": [
+      "Tápiószecső II., III. Tápiószecső bal, Tápiószecső Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső IV. vágány, Tápiószecső jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cckj": {
+    "munkavegzes_helye": "Tápiószecső állomás jobb, Tápiószecső-Nagykáta jobb",
+    "kikapcsolt_resz": [
+      "Tápiószecső IV., V., Tápiószecső jobb, Tápiószecső-Nagykáta jobb, Tápiószecső Áj, Löj, Nagykáta Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső III. vágány, Tápiószecső bal, Tápiószecső-Nagykáta bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "cckb": {
+    "munkavegzes_helye": "Tápiószecső állomás bal, Tápiószecső-Nagykáta bal",
+    "kikapcsolt_resz": [
+      "Tápiószecső II., III., Tápiószecső bal, Tápiószecső-Nagykáta bal, Tápiószecső Áb, Löb, Nagykáta Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső IV. vágány, Tápiószecső jobb, Tápiószecső-Nagykáta jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ckj": {
+    "munkavegzes_helye": "Tápiószecső-Nagykáta jobb",
+    "kikapcsolt_resz": [
+      "Tápiószecső-Nagykáta jobb, Tápiószecső Löj, Nagykáta Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső-Nagykáta bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ckb": {
+    "munkavegzes_helye": "Tápiószecső-Nagykáta bal",
+    "kikapcsolt_resz": [
+      "Tápiószecső-Nagykáta bal, Tápiószecső Löb, Nagykáta Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószecső-Nagykáta jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kkcj": {
+    "munkavegzes_helye": "Nagykáta állomás jobb, Tápiószecső-Nagykáta jobb",
+    "kikapcsolt_resz": [
+      "Nagykáta III., Nagykáta jobb, Nagykáta Áj, Bpj, Tápiószecső Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta II., V. vágány, Nagykáta bal, Nagykáta mellék jobb, Tápiószecső-Nagykáta bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kkcb": {
+    "munkavegzes_helye": "Nagykáta állomás bal, Tápiószecső-Nagykáta bal",
+    "kikapcsolt_resz": [
+      "Nagykáta I., II., Nagykáta bal, Nagykáta Áb, Bpb, Tápiószecső Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta III. vágány, Nagykáta jobb, Tápiószecső-Nagykáta jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kj": {
+    "munkavegzes_helye": "Nagykáta állomás jobb",
+    "kikapcsolt_resz": [
+      "Nagykáta III., Nagykáta jobb, Nagykáta Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta II., V. vágány, Nagykáta bal, Nagykáta mellék jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kb": {
+    "munkavegzes_helye": "Nagykáta állomás bal",
+    "kikapcsolt_resz": [
+      "Nagykáta I., II., Nagykáta bal,  Nagykáta Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta III. vágány, Nagykáta jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kksj": {
+    "munkavegzes_helye": "Nagykáta állomás jobb, Nagykáta-Tápiószele jobb",
+    "kikapcsolt_resz": [
+      "Nagykáta III., Nagykáta jobb, Nagykáta Áj, Löj, Tápiószele Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta II., V. vágány, Nagykáta bal, Nagykáta mellék jobb, Nagykáta-Tápiószele bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "kksb": {
+    "munkavegzes_helye": "Nagykáta állomás bal, Nagykáta-Tápiószele bal",
+    "kikapcsolt_resz": [
+      "Nagykáta I., II., Nagykáta bal, Nagykáta Áb, Löb, Tápiószele Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta III. vágány, Nagykáta jobb, Nagykáta-Tápiószele jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ksj": {
+    "munkavegzes_helye": "Nagykáta-Tápiószele jobb",
+    "kikapcsolt_resz": [
+      "Nagykáta-Tápiószele jobb, Nagykáta Löj, Tápiószele Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta-Tápiószele bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ksb": {
+    "munkavegzes_helye": "Nagykáta-Tápiószele bal",
+    "kikapcsolt_resz": [
+      "Nagykáta-Tápiószele bal, Nagykáta Löb, Tápiószele Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Nagykáta-Tápiószele jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sksj": {
+    "munkavegzes_helye": "Tápiószele állomás, Nagykáta-Tápiószele jobb",
+    "kikapcsolt_resz": [
+      "Tápiószele II., III., Tápiószele jobb, Tápiószele Áj, Bpj, Nagykáta Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele IV. vágány, Tápiószele bal, Nagykáta-Tápiószele bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sksb": {
+    "munkavegzes_helye": "Tápiószele állomás bal, Nagykáta-Tápiószele bal",
+    "kikapcsolt_resz": [
+      "Tápiószele IV., V., Tápiószele bal, Tápiószele Áb, Bpb, Nagykáta Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele III. vágány, Tápiószele jobb, Nagykáta-Tápiószele jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sj": {
+    "munkavegzes_helye": "Tápiószele állomás jobb",
+    "kikapcsolt_resz": [
+      "Tápiószele II., III., Tápiószele jobb, Tápiószele Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele IV. vágány, Tápiószele bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sb": {
+    "munkavegzes_helye": "Tápiószele állomás bal",
+    "kikapcsolt_resz": [
+      "Tápiószele IV., V., Tápiószele bal, Tápiószele Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele III. vágány, Tápiószele jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ssgj": {
+    "munkavegzes_helye": "Tápiószele állomás jobb, Tápiószele-Tápiógyörgye jobb",
+    "kikapcsolt_resz": [
+      "Tápiószele II., III., Tápiószele jobb, Tápiószele Áj, Löj, Tápiógyörgye Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele IV. vágány, Tápiógyörgye bal, Tápiószele-Tápiógyörgye bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ssgb": {
+    "munkavegzes_helye": "Tápiószele állomás bal, Tápiószele-Tápiógyörgye bal",
+    "kikapcsolt_resz": [
+      "Tápiószele IV., V., Tápiószele bal, Tápiószele Áb, Löb, Tápiógyörgye Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele III. vágány, Tápiószele jobb, Tápiószele-Tápiógyörgye jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sgj": {
+    "munkavegzes_helye": "Tápiószele-Tápiógyörgye jobb",
+    "kikapcsolt_resz": [
+      "Tápiószele Löj, Tápiógyörgye Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele-Tápiógyörgye bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "sgb": {
+    "munkavegzes_helye": "Tápiószele-Tápiógyörgye bal",
+    "kikapcsolt_resz": [
+      "Tápiószele Löb, Tápiógyörgye Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiószele-Tápiógyörgye jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ggsj": {
+    "munkavegzes_helye": "Tápiógyörgye állomás jobb, Tápiószele-Tápiógyörgye jobb",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye IV., Tápiógyörgye Áj, Tápiógyörgye Bpj, Tápiószele Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye III. vágány, Tápiógyörgye bal, Tápiószele-Tápiógyörgye bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ggsb": {
+    "munkavegzes_helye": "Tápiógyörgye állomás bal, Tápiószele-Tápiógyörgye bal",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye II., III., Tápiógyörgye Áb, Tápiógyörgye Bpb, Tápiószele Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye IV. vágány, Tápiógyörgye jobb, Tápiószele-Tápiógyörgye jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "gj": {
+    "munkavegzes_helye": "Tápiógyörgye állomás jobb",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye IV., Tápiógyörgye jobb, Tápiógyörgye Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye III. vágány, Tápiógyörgye bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "gb": {
+    "munkavegzes_helye": "Tápiógyörgye állomás bal",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye II., III., Tápiógyörgye bal, Tápiógyörgye Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye IV. vágány, Tápiógyörgye jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "gguj": {
+    "munkavegzes_helye": "Tápiógyörgye állomás jobb, Tápiógyörgye-Újszász jobb",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye IV., Tápiógyörgye jobb, Tápiógyörgye Áj, Löj, Újszász Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye II., III. vágány, Tápiógyörgye bal, Tápiógyörgye-Újszász bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ggub": {
+    "munkavegzes_helye": "Tápiógyörgye állomás bal, Tápiógyörgye-Újszász bal",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye II., III., Tápiógyörgye bal, Tápiógyörgye-Újszász bal, Tápiógyörgye Áb, Löb, Újszász Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye IV. vágány, Tápiógyörgye jobb, Tápiógyörgye-Újszász jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "guj": {
+    "munkavegzes_helye": "Tápiógyörgye-Újszász jobb",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye-Újszász jobb, Tápiógyörgye Löj, Újszász Bpj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye-Újszász bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "gub": {
+    "munkavegzes_helye": "Tápiógyörgye-Újszász bal",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye-Újszász bal, Tápiógyörgye Löb, Újszász Bpb"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Tápiógyörgye-Újszász jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uugj": {
+    "munkavegzes_helye": "Újszász állomás jobb, Tápiógyörgye-Újszász jobb",
+    "kikapcsolt_resz": [
+      "Újszász IV., V., Újszász jobb, Újszász Áj, Bpj, Tápiógyörgye Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász III., VI. vágány, Újszász bal, Újszász mellék jobb, Tápiógyörgye-Újszász bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uugb": {
+    "munkavegzes_helye": "Újszász állomás bal, Tápiógyörgye-Újszász bal",
+    "kikapcsolt_resz": [
+      "Újszász II., III., Újszász bal, Újszász Áb, Bpb, Tápiógyörgye Löb"
+    ],
+    "foldelesi_pontok": [
+      "01525, 01731, 01809, 01925"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász IV. vágány, Újszász jobb, Tápiógyörgye-Újszász jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uuj": {
+    "munkavegzes_helye": "Újszász állomás bal, Jászboldogháza-Újszász",
+    "kikapcsolt_resz": [
+      "Újszász II., III., Újszász bal, Újszász Áb, HV, Jászboldogháza UV"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász IV., V. vágány, Újszász jobb, állomás előtti szakaszolások"
+    ]
+  },
+  "uj": {
+    "munkavegzes_helye": "Újszász állomás jobb",
+    "kikapcsolt_resz": [
+      "Újszász IV., V., Újszász jobb, Újszász Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász III., VI. vágány, Újszász bal, Újszász mellék jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ub": {
+    "munkavegzes_helye": "Újszász állomás bal",
+    "kikapcsolt_resz": [
+      "Újszász II. III., Újszász bal, Újszász Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász IV. vágány, Újszász jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uuszj": {
+    "munkavegzes_helye": "Újszász állomás jobb, Újszász-Szolnok jobb",
+    "kikapcsolt_resz": [
+      "Újszász IV., V., Újszász jobb, Újszász Áj, Löj, Szolnok Uj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász III., VI. vágány, Újszász bal, Újszász mellék jobb, Újszász-Szolnok bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uuszb": {
+    "munkavegzes_helye": "Újszász állomás bal, Újszász-Szolnok bal",
+    "kikapcsolt_resz": [
+      "Újszász II. III., Újszász bal, Újszász Áb, Löb, Szolnok Ub"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb, 01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász IV. vágány, Újszász jobb, Újszász-Szolnok jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uszj": {
+    "munkavegzes_helye": "Újszász-Szolnok jobb",
+    "kikapcsolt_resz": [
+      "Újszász Löj, Szolnok Uj"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász-Szolnok bal, állomás előtti szakaszolások"
+    ]
+  },
+
+  "uszb": {
+    "munkavegzes_helye": "Újszász-Szolnok bal",
+    "kikapcsolt_resz": [
+      "Újszász Löb, Szolnok Ub"
+    ],
+    "foldelesi_pontok": [
+      "01929, 02113"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász-Szolnok jobb, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ptjb": {
+    "munkavegzes_helye": "Jászberény-Portelek",
+    "kikapcsolt_resz": [
+      "Portelek Hv, Jászberény Uv"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások, Portelek-Jászberény tápvezeték"
+    ]
+  },
+
+  "ptptjb": {
+    "munkavegzes_helye": "Portelek állomás, Jászberény-Portelek",
+    "kikapcsolt_resz": [
+      "Portelek II., Portelek Áj, Hv, Jászberény Uv"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Portelek III. vágány, állomás előtti szakaszolások, Portelek-Jászberény tápvezeték"
+    ]
+  },
+
+  "pb": {
+    "munkavegzes_helye": "Portelek állomás",
+    "kikapcsolt_resz": [
+      "Portelek III., Portelek Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Portelek II. vágány"
+    ]
+  },
+
+  "pj": {
+    "munkavegzes_helye": "Portelek állomás",
+    "kikapcsolt_resz": [
+      "Portelek II., Portelek Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Portelek III. vágány, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ptptj": {
+    "munkavegzes_helye": "Portelek állomás, Portelek-Jászboldogháza",
+    "kikapcsolt_resz": [
+      "Portelek II., Portelek Áj, Uv, Jászboldogháza Hv"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Portelek III. vágány, állomás előtti szakaszolások, Portelek-Jászboldogháza tápvezeték"
+    ]
+  },
+
+  "jpt": {
+    "munkavegzes_helye": "Portelek-Jászboldogháza",
+    "kikapcsolt_resz": [
+      "Jászboldogháza Hv, Portelek Uv"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Portelek-Jászboldogháza tápvezeték, állomás előtti szakaszolások"
+    ]
+  },
+
+  "jjpt": {
+    "munkavegzes_helye": "Jászboldogháza állomás, Portelek-Jászboldogháza",
+    "kikapcsolt_resz": [
+      "Jászboldogháza II., Jászboldogháza Áj, Hv; Portelek Uv"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Jászboldogháza III. vágány, Portelek-Jászboldogháza tápvezeték, állomás előtti szakaszolások"
+    ]
+  },
+
+  "jb": {
+    "munkavegzes_helye": "Jászboldogháza állomás",
+    "kikapcsolt_resz": [
+      "Jászboldogháza III., Jászboldogháza Áb"
+    ],
+    "foldelesi_pontok": [
+      "01807, 01923, kapcsolókert Áb"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Jászboldogháza II. vágány"
+    ]
+  },
+
+  "jj": {
+    "munkavegzes_helye": "Jászboldogháza állomás",
+    "kikapcsolt_resz": [
+      "Jászboldogháza II., Jászboldogháza Áj"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Jászboldogháza III. vágány, állomás előtti szakaszolások"
+    ]
+  },
+
+  "jju": {
+    "munkavegzes_helye": "Jászboldogháza állomás, Jászboldogháza-Újszász",
+    "kikapcsolt_resz": [
+      "Jászboldogháza II., Jászboldogháza Áj, Uv, Újszász Hv, Újszász alállomás H1V"
+    ],
+    "foldelesi_pontok": [
+      "01808, 01924, kapcsolókert Áj, 01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Jászboldogháza III. vágány, Jászboldogháza-Újszász tápvezeték, állomás előtti szakaszolások"
+    ]
+  },
+
+  "ju": {
+    "munkavegzes_helye": "Jászboldogháza-Újszász",
+    "kikapcsolt_resz": [
+      "Jászboldogháza Uv, Újszász Hv, Újszász alállomás H1V"
+    ],
+    "foldelesi_pontok": [
+      "01930, 02114"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Jászboldogháza-Újszász tápvezeték, állomás előtti szakaszolások"
+    ]
+  },
+
+"matfm": {
+    "munkavegzes_helye": "Maglód állomás",
+    "kikapcsolt_resz": [
+      "Maglód Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"gytfm": {
+    "munkavegzes_helye": "Gyömrő állomás",
+    "kikapcsolt_resz": [
+      "Gyömrő Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"metfm": {
+    "munkavegzes_helye": "Mende állomás",
+    "kikapcsolt_resz": [
+      "Mende Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"ytfm": {
+    "munkavegzes_helye": "Sülysáp állomás",
+    "kikapcsolt_resz": [
+      "Sülysáp Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"ctfm": {
+    "munkavegzes_helye": "Tápiószecső állomás",
+    "kikapcsolt_resz": [
+      "Tápiószecső Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"ktfm": {
+    "munkavegzes_helye": "Nagykáta állomás",
+    "kikapcsolt_resz": [
+      "Nagykáta Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"stfm": {
+    "munkavegzes_helye": "Tápiószele állomás",
+    "kikapcsolt_resz": [
+      "Tápiószele Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"gtfm": {
+    "munkavegzes_helye": "Tápiógyörgye állomás",
+    "kikapcsolt_resz": [
+      "Tápiógyörgye Áj, Áb, megkerülő vezetékek, Üzem 1, 2, 3, 4"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"utfm": {
+    "munkavegzes_helye": "Újszász állomás",
+    "kikapcsolt_resz": [
+      "Újszász Áj, Áb, áj, megkerülő vezetékek, Üzem 5, 6, 7, 8, 9, Újszász alállomás Löb, Löj"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"ptfm": {
+    "munkavegzes_helye": "Portelek állomás",
+    "kikapcsolt_resz": [
+      "Portelek Áj, Áb, megkerülő vezetékek, Üzem 1, 2, Jászboldogháza Ht, Jászberény Ut"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+
+"jtfm": {
+    "munkavegzes_helye": "Jászboldogháza állomás",
+    "kikapcsolt_resz": [
+      "Jászboldogháza Áj, Áb, megkerülő vezetékek, Üzem 1, 2, Újszász alállomás H1T, Portelek Ut"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "állomás előtti szakaszolások"
+    ]
+  },
+"U57": {
+    "munkavegzes_helye": "Újszász állomás, Tápiógyörgye-Újszász jobb",
+    "kikapcsolt_resz": [
+      "Újszász II., III., Újszász Áb, Bpb, Tápiógyörgye Löb, Újszász alállomás H1V, Bpb, Löb, Jászboldogháza UV"
+    ],
+    "foldelesi_pontok": [
+      "01524, 01730, 01808, 01924"
+    ],
+    "legkozelebbi_feszultseg_alatt": [
+      "Újszász IV., V. vágány, Tápiógyörgye-Újszász jobb, állomás előtti szakaszolások"
+    ]
+  }  
+
+}

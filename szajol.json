@@ -1,0 +1,547 @@
+{
+  "szinek_vilagos": {
+    "A_bal":        "#0055FF",
+    "A_jobb":       "#D62828",
+    "A_extra2":     "#FF6666",
+    "A_kozep":      "#AADD00",
+    "B_bal":        "#00B894",
+    "B_jobb":       "#E67E00",
+    "B_extra1":     "#FFCC00",
+    "B_kozep":      "#AADD00",
+    "C_bal":        "#F0B800",
+    "C_jobb":       "#8E44AD",
+    "C_kozep":      "#AADD00",
+    "kikapcsolt":   "#707070",
+    "foldelt":      "#8B4513",
+    "zarlat":       "#FF00FF",
+    "gyujtosin":    "#AADD00",
+    "mellekaramkor":"#AADD00",
+    "feed":         "#AADD00"
+},
+  "szinek_sotet": {
+    "A_bal":        "#4D8AFF",
+    "A_jobb":       "#FF5555",
+    "A_extra2":     "#FF8888",
+    "A_kozep":      "#CCFF33",
+    "B_bal":        "#00DBA8",
+    "B_jobb":       "#FFAA22",
+    "B_extra1":     "#FFDD55",
+    "B_kozep":      "#CCFF33",
+    "C_bal":        "#FFD700",
+    "C_jobb":       "#BB66FF",
+    "C_kozep":      "#CCFF33",
+    "kikapcsolt":   "#909090",
+    "foldelt":      "#A0522D",
+    "zarlat":       "#FF44FF",
+    "gyujtosin":    "#CCFF33",
+    "mellekaramkor":"#CCFF33",
+    "feed":         "#CCFF33"
+},
+
+  "feeds": [
+    {
+      "node": "w-sza-alallomas",
+      "group": "w-sza-alallomas",
+      "phase": "C",
+      "oldal": "kozep" 
+    }
+  ],
+  "stations": [
+    {
+      "name": "SZAJOL",
+      "nodes": {
+        "w-sza-str-a": {
+          "connects": ["s-sza-str-a"],
+          "element_id": "w-sza-str-a",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C"
+        },
+        "w-sza-str-b": {
+          "connects": ["s-sza-str-b"],
+          "element_id": "w-sza-str-b",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C"          
+        },
+        "w-sza-str-c": {
+          "connects": ["s-sza-str-c"],
+          "element_id": "w-sza-str-c",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C"
+        },
+        "w-sza-tt-j": {
+          "connects": ["s-sza-u6"],
+          "element_id": "w-sza-tt-j",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-tt-b": {
+          "connects": ["s-sza-u5"],
+          "element_id": "w-sza-tt-b",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-tm-j": {
+          "connects": ["s-sza-u4"],
+          "element_id": "w-sza-tm-j",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-tm-b": {
+          "connects": ["s-sza-u3"],
+          "element_id": "w-sza-tm-b",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-alj": {
+          "connects": ["s-sza-albpj", "s-sza-alj"],
+          "element_id": "w-sza-alj",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-alb": {
+          "connects": ["s-sza-albpb", "s-sza-alb"],
+          "element_id": "w-sza-alb",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-alallomas": {
+          "connects": ["s-sza-alj", "s-sza-alb"],
+          "element_id": "w-sza-alallomas",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "kozep"
+        },
+        "w-sza-r1": {
+          "connects": ["s-sza-r1"],
+          "element_id": "w-sza-r1",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C"
+        },
+        "w-sza-aj1": {
+          "connects": ["s-sza-aj1"],
+          "element_id": "w-sza-aj1",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-aj2": {
+          "connects": ["s-sza-aj2", "s-sza-r1"],
+          "element_id": "w-sza-aj2",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-ab": {
+          "connects": ["s-sza-ab"],
+          "element_id": "w-sza-ab",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-Aj": {
+          "connects": ["s-sza-Aj"],
+          "element_id": "w-sza-Aj",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-Ab": {
+          "connects": ["s-sza-Ab"],
+          "element_id": "w-sza-Ab",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-o": {
+          "connects": ["s-sza-ob", "s-sza-oj", "s-sza-ab", "s-sza-aj1", "s-sza-aj2", "s-sza-str-c"],
+          "element_id": "w-sza-o",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "kozep"
+        },
+        "w-sza-jgys": {
+          "connects": ["s-sza-alj", "s-sza-bpj", "s-sza-Aj", "s-sza-znj", "s-sza-lj", "s-sza-oj"],
+          "element_id": "w-sza-jgys",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-bgys": {
+          "connects": ["s-sza-alb", "s-sza-bpb", "s-sza-Ab", "s-sza-znb", "s-sza-lb", "s-sza-ob"],
+          "element_id": "w-sza-bgys",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-znjm": {
+          "connects": ["s-sza-u4", "s-sza-znj"],
+          "element_id": "w-sza-znjm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-znbm": {
+          "connects": ["s-sza-u3", "s-sza-znb"],
+          "element_id": "w-sza-znbm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-ljm": {
+          "connects": ["s-sza-u6", "s-sza-lj"],
+          "element_id": "w-sza-ljm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-lbm": {
+          "connects": ["s-sza-u5", "s-sza-lb"],
+          "element_id": "w-sza-lbm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-bpjm": {
+          "connects": ["s-sza-u2", "s-sza-bpj"],
+          "element_id": "w-sza-bpjm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        },
+        "w-sza-bpbm": {
+          "connects": ["s-sza-u1", "s-sza-bpb"],
+          "element_id": "w-sza-bpbm",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-szo-b": {
+          "connects": ["s-sza-u1"],
+          "element_id": "w-sza-szo-b",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "bal"
+        },
+        "w-sza-szo-j": {
+          "connects": ["s-sza-u2"],
+          "element_id": "w-sza-szo-j",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "jobb"
+        }
+      },
+      "switches": {
+        "s-sza-albpj": {
+          "type": "szakaszolo",
+          "from": "w-sza-alallomas",
+          "to": "w-sza-alj",
+          "state": "closed",
+          "graphics": {
+            "element_id": "s-sza-albpj"
+          }
+        },
+        "s-sza-albpb": {
+          "type": "szakaszolo",
+          "from": "w-sza-alallomas",
+          "to": "w-sza-alb",
+          "state": "closed",
+          "graphics": {
+            "element_id": "s-sza-albpb"
+          }
+        },
+        "s-sza-Ab": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-Ab"
+          }
+        },
+        "s-sza-Aj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-Aj"
+          }
+        },
+        "s-sza-ab": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-ab"
+          }
+        },
+        "s-sza-aj1": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-aj1"
+          }
+        },
+        "s-sza-aj2": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-aj2"
+          }
+        },
+        "s-sza-alb": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-alb"
+          }
+        },
+        "s-sza-alj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-alj"
+          }
+        },
+        "s-sza-bpb": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-bpb"
+          }
+        },
+        "s-sza-bpj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-bpj"
+          }
+        },
+        "s-sza-lb": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-lb"
+          }
+        },
+        "s-sza-lj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-lj"
+          }
+        },
+        "s-sza-ob": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-ob"
+          }
+        },
+        "s-sza-oj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-oj"
+          }
+        },
+        "s-sza-r1": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-r1"
+          }
+        },
+        "s-sza-str": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-str"
+          }
+        },
+        "s-sza-str-a": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-str-a"
+          }
+        },
+        "s-sza-str-b": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-str-b"
+          }
+        },
+        "s-sza-str-c": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-str-c"
+          }
+        },
+        "s-sza-u1": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u1"
+          }
+        },
+        "s-sza-u2": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u2"
+          }
+        },
+        "s-sza-u3": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u3"
+          }
+        },
+        "s-sza-u4": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u4"
+          }
+        },
+        "s-sza-u5": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u5"
+          }
+        },
+        "s-sza-u6": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-u6"
+          }
+        },
+        "s-sza-znb": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-znb"
+          }
+        },
+        "s-sza-znj": {
+          "type": "szakaszolo",
+          "from": "",
+          "to": "",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-sza-znj"
+          }
+        }
+      }
+    }
+  ]
+}

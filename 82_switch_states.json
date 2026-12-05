@@ -1,0 +1,44 @@
+{
+  "switch_states": {
+    "s_H1V":   { "state": "closed", "group": "w_Alallomas_HTK_gys", "_base_angle": 0 },
+    "s_THv":   { "state": "closed", "group": "w_Hv_megker", "_base_angle": 270 },
+    "s_H1T":   { "state": "closed", "group": "w_Alallomas_HTK_gys", "_base_angle": 180 },
+
+    "s_JBH_U2": { "state": "closed", "group": "w_JBH_Uv_megker","_base_angle": 90 },
+    "s_JBH_Uv": { "state": "closed", "group": "w_JBH_Uv_megker","_base_angle": 0 },
+    "s_JBH_Hv": { "state": "closed", "group": "w_JBH_Hv_megker","_base_angle": 180 },
+    "s_JBH_U1": { "state": "closed", "group": "w_JBH_Hv_megker","_base_angle": 90 },
+    "s_JBH_Ut": { "state": "closed", "group": "w_JBH_Ut","_base_angle": 0 },
+    "s_JBH_Ht": { "state": "closed", "group": "w_JBH_Ht","_base_angle": 180 },
+    "s_JBH_Oj": { "state": "closed", "group": "w_JBH_O","_base_angle": 0 },
+    "s_JBH_Ob": { "state": "closed", "group": "w_JBH_O","_base_angle": 0 },
+    "s_JBH_STR": { "state": "closed", "group": "w_JBH_STR","_base_angle": 0 },
+    "s_JBH_Aj": { "state": "closed", "group": "w_JBH_Aj","_base_angle": 180 },
+    "s_JBH_Ab": { "state": "closed", "group": "w_JBH_Ab","_base_angle": 180 },
+    "s_JBH_R1": { "state": "open", "group": "w_JBH_R1","_base_angle": 270 },
+    "s_JBH_R2": { "state": "open", "group": "w_JBH_R2","_base_angle": 270 },
+
+    "s_PT_U2": { "state": "closed", "group": "w_PT_Uv_megker","_base_angle": 90 },
+    "s_PT_Uv": { "state": "closed", "group": "w_PT_Uv_megker","_base_angle": 0 },
+    "s_PT_Hv": { "state": "closed", "group": "w_PT_Hv_megker","_base_angle": 180 },
+    "s_PT_U1": { "state": "closed", "group": "w_PT_Hv_megker","_base_angle": 90 },
+    "s_PT_Ut": { "state": "closed", "group": "w_JBH_Ht","_base_angle": 0 },
+    "s_PT_Ht": { "state": "open", "group": "w_PT_Ht","_base_angle": 180 },
+    "s_PT_Oj": { "state": "closed", "group": "w_PT_O","_base_angle": 0 },
+    "s_PT_Ob": { "state": "closed", "group": "w_PT_O","_base_angle": 0 },
+    "s_PT_STR": { "state": "closed", "group": "w_PT_STR","_base_angle": 0 },
+    "s_PT_Aj": { "state": "closed", "group": "w_PT_Aj","_base_angle": 180 },
+    "s_PT_Ab": { "state": "closed", "group": "w_PT_Ab","_base_angle": 180 },
+    "s_PT_R1": { "state": "open", "group": "w_PT_R1","_base_angle": 270 },
+    "s_PT_R2": { "state": "open", "group": "w_PT_R2","_base_angle": 270 },
+
+    "s_JB_FH_UV": { "state": "open", "group": "w_JB_FH_semleges","_base_angle": 180 },
+    "s_JB_FH_HnV": { "state": "open", "group": "w_JB_FH_semleges","_base_angle": 0 },
+    "s_JB_FH_HnT_UT": { "state": "closed", "group": "w_JB_FH_HnT_UT","_base_angle": 0 },
+
+    "s_JB_Ut": { "state": "open", "group": "w_JB_Ut","_base_angle": 0 },
+    "s_JB_Uv": { "state": "closed", "group": "w_JB_Uv","_base_angle": 0 }
+  }
+}
+
+

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "U5-7",
+    "nev": "Üzem 5-7",
+    "gomb_x": "11500px",
+    "gomb_y": "1150px",
+    "felirat_x": "11700px",
+    "felirat_y": "1000px",
+    "jelzo_layer": "U57",
+    "lepesek": [
+      { "kapcsolo": "s_U_Hv", "allapot": "open", "felirat": "Újszász Hv nyitva" },
+      { "kapcsolo": "s_U_Bpb", "allapot": "open", "felirat": "Újszász Bpb nyitva" },
+      { "kapcsolo": "s_U_Ab", "allapot": "open", "felirat": "Újszász Ab nyitva" },
+      { "kapcsolo": "s_H1V", "allapot": "open", "felirat": "Újszász H1V nyitva" },
+      { "kapcsolo": "s_Alallomas_Bpb", "allapot": "open", "felirat": "Újszász Alállomás Bpb nyitva" },
+      { "kapcsolo": "s_Alallomas_Lob", "allapot": "open", "felirat": "Újszász Alállomás Löb nyitva" },
+      { "kapcsolo": "s_JBH_Uv", "allapot": "open", "felirat": "Jászboldogháza Uv nyitva" },
+      { "kapcsolo": "s_g_lob", "allapot": "open", "felirat": "Tápiógyörgye Löb nyitva" },
+      { "kapcsolo": "s_82_fhuv", "allapot": "closed", "felirat": "Újszász Fázishatár 82 FhUv zárva" },
+      { "kapcsolo": "s_82_fhhv", "allapot": "closed", "felirat": "Újszász Fázishatár 82 FhHv zárva" },
+      { "kapcsolo": "s_U_FhBpb", "allapot": "closed", "felirat": "Újszász Fázishatár FhBpb zárva" },
+      { "kapcsolo": "s_U_FhLb", "allapot": "closed", "felirat": "Újszász Fázishatár FhLöb zárva" }
+    ]
+  },
+  {
+    "id": "Ujszasz_tfm",
+    "nev": "TFM",
+    "gomb_x": "11600px",
+    "gomb_y": "1150px",
+    "felirat_x": "11700px",
+    "felirat_y": "1000px",
+    "jelzo_layer": "utfm",
+    "lepesek": [
+      { "kapcsolo": "s_Alallomas_Lob", "allapot": "open", "felirat": "Újszász Alállomás Löb nyitva" },
+      { "kapcsolo": "s_Alallomas_Loj", "allapot": "open", "felirat": "Újszász Alállomás Löj nyitva" },
+      { "kapcsolo": "s_A_Fh_Bpb", "allapot": "closed", "felirat": "Abonyi út Fázishatár Bpb zárva" },
+      { "kapcsolo": "s_A_Fh_Lob", "allapot": "closed", "felirat": "Abonyi út Fázishatár Löb zárva" },
+      { "kapcsolo": "s_A_Fh_Bpj", "allapot": "closed", "felirat": "Abonyi út Fázishatár Bpj zárva" },
+      { "kapcsolo": "s_A_Fh_Loj", "allapot": "closed", "felirat": "Abonyi út Fázishatár Löj zárva" },
+      { "kapcsolo": "s_U_U5", "allapot": "open", "felirat": "Újszász Ü5 nyitva" },
+      { "kapcsolo": "s_U_U6", "allapot": "open", "felirat": "Újszász Ü6 nyitva" },
+      { "kapcsolo": "s_U_U7", "allapot": "open", "felirat": "Újszász Ü7 nyitva" },
+      { "kapcsolo": "s_U_U8", "allapot": "open", "felirat": "Újszász Ü8 nyitva" },
+      { "kapcsolo": "s_U_U9", "allapot": "open", "felirat": "Újszász Ü9 nyitva" },
+      { "kapcsolo": "s_82_fhuv", "allapot": "closed", "felirat": "Újszász Fázishatár 82 FhUv zárva" },
+      { "kapcsolo": "s_82_fhhv", "allapot": "closed", "felirat": "Újszász Fázishatár 82 FhHv zárva" }
+    ]
+  }
+]
