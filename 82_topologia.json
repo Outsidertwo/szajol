@@ -3832,7 +3832,7 @@
           "oldal": "bal"
         },
         "w-sza-znjm": {
-          "connects": ["s-sza-u4", "s-sza-znj"],
+          "connects": ["s-sza-u4", "s-sza-znj", "s-sza-str-b"],
           "element_id": "w-sza-znjm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -3864,7 +3864,7 @@
           "oldal": "bal"
         },
         "w-sza-bpjm": {
-          "connects": ["s-sza-u2", "s-sza-bpj"],
+          "connects": ["s-sza-u2", "s-sza-bpj", "s-sza-str-a"],
           "element_id": "w-sza-bpjm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
