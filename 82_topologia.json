@@ -11,6 +11,14 @@
     "C_bal":        "#F0B800",
     "C_jobb":       "#8E44AD",
     "C_kozep":      "#AADD00",
+    "C_extra1":     "#E63946",
+    "C_extra2":     "#F4A261",
+    "C_extra3":     "#2A9D8F",
+    "C_extra4":     "#457B9D",
+    "C_extra5":     "#9B5DE5",
+    "C_extra6":     "#D45087",
+    "C_extra7":     "#00A6A6",
+    "C_extra8":     "#6A994E",
     "kikapcsolt":   "#707070",
     "foldelt":      "#8B4513",
     "zarlat":       "#FF00FF",
@@ -30,6 +38,14 @@
     "C_bal":        "#FFD700",
     "C_jobb":       "#BB66FF",
     "C_kozep":      "#CCFF33",
+    "C_extra1":     "#FF6B75",
+    "C_extra2":     "#FFC078",
+    "C_extra3":     "#52D6C5",
+    "C_extra4":     "#75B9E7",
+    "C_extra5":     "#C49AFF",
+    "C_extra6":     "#F18AB5",
+    "C_extra7":     "#55D6D6",
+    "C_extra8":     "#A5CC75",
     "kikapcsolt":   "#909090",
     "foldelt":      "#A0522D",
     "zarlat":       "#FF44FF",
@@ -3773,7 +3789,7 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "fazis": "C",
-          "oldal": "extra1"
+          "oldal": "extra7"
         },
         "w-sza-aj2": {
           "connects": ["s-sza-aj2", "s-sza-r1"],
@@ -3781,7 +3797,7 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "fazis": "C",
-          "oldal": "extra1"
+          "oldal": "extra8"
         },
         "w-sza-ab": {
           "connects": ["s-sza-ab"],
@@ -3954,7 +3970,7 @@
           "from": "w-sza-o",
           "to": "w-sza-aj1",
           "state": "closed",
-          "oldal": "extra1",
+          "oldal": "extra7",
           "graphics": {
             "element_id": "s-sza-aj1"
           }
@@ -3964,7 +3980,7 @@
           "from": "w-sza-o",
           "to": "w-sza-aj2",
           "state": "closed",
-          "oldal": "extra1",
+          "oldal": "extra8",
           "graphics": {
             "element_id": "s-sza-aj2"
           }
