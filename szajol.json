@@ -262,6 +262,8 @@
           "oldal": "jobb"
         }
       },
+
+
       "switches": {
         "s-sza-albpj": {
           "type": "szakaszolo",
@@ -283,8 +285,8 @@
         },
         "s-sza-Ab": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bgys",
+          "to": "w-sza-Ab",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -293,8 +295,8 @@
         },
         "s-sza-Aj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-jgys",
+          "to": "w-sza-Aj",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -303,8 +305,8 @@
         },
         "s-sza-ab": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-o",
+          "to": "w-sza-ab",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -313,8 +315,8 @@
         },
         "s-sza-aj1": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-o",
+          "to": "w-sza-aj1",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -323,8 +325,8 @@
         },
         "s-sza-aj2": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-o",
+          "to": "w-sza-aj2",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -333,8 +335,8 @@
         },
         "s-sza-alb": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-alb",
+          "to": "w-sza-bgys",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -343,8 +345,8 @@
         },
         "s-sza-alj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-alj",
+          "to": "w-sza-jgys",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -353,8 +355,8 @@
         },
         "s-sza-bpb": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bgys",
+          "to": "w-sza-bpbm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -363,8 +365,8 @@
         },
         "s-sza-bpj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-jgys",
+          "to": "w-sza-bpjm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -373,8 +375,8 @@
         },
         "s-sza-lb": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bgys",
+          "to": "w-sza-lbm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -383,8 +385,8 @@
         },
         "s-sza-lj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-jgys",
+          "to": "w-sza-ljm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -393,8 +395,8 @@
         },
         "s-sza-ob": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bgys",
+          "to": "w-sza-o",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -403,8 +405,8 @@
         },
         "s-sza-oj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-jgys",
+          "to": "w-sza-o",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -413,29 +415,19 @@
         },
         "s-sza-r1": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
-          "state": "closed",
+          "from": "w-sza-aj2",
+          "to": "w-sza-r1",
+          "state": "open",
           "oldal": "jobb",
           "graphics": {
             "element_id": "s-sza-r1"
           }
         },
-        "s-sza-str": {
-          "type": "szakaszolo",
-          "from": "",
-          "to": "",
-          "state": "closed",
-          "oldal": "jobb",
-          "graphics": {
-            "element_id": "s-sza-str"
-          }
-        },
         "s-sza-str-a": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
-          "state": "closed",
+          "from": "w-sza-bpjm",
+          "to": "w-sza-str-a",
+          "state": "open",
           "oldal": "jobb",
           "graphics": {
             "element_id": "s-sza-str-a"
@@ -443,9 +435,9 @@
         },
         "s-sza-str-b": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
-          "state": "closed",
+          "from": "w-sza-znjm",
+          "to": "w-sza-str-b",
+          "state": "open",
           "oldal": "jobb",
           "graphics": {
             "element_id": "s-sza-str-b"
@@ -453,8 +445,8 @@
         },
         "s-sza-str-c": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-o",
+          "to": "w-sza-str-c",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -463,8 +455,8 @@
         },
         "s-sza-u1": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bpbm",
+          "to": "w-sza-szo-b",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -473,8 +465,8 @@
         },
         "s-sza-u2": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bpjm",
+          "to": "w-sza-szo-j",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -483,8 +475,8 @@
         },
         "s-sza-u3": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-znbm",
+          "to": "w-sza-tm-b",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -493,8 +485,8 @@
         },
         "s-sza-u4": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-znjm",
+          "to": "w-sza-tm-j",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -503,8 +495,8 @@
         },
         "s-sza-u5": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-lbm",
+          "to": "w-sza-tt-b",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -513,8 +505,8 @@
         },
         "s-sza-u6": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-ljm",
+          "to": "w-sza-tt-j",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -523,8 +515,8 @@
         },
         "s-sza-znb": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-bgys",
+          "to": "w-sza-znbm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
@@ -533,8 +525,8 @@
         },
         "s-sza-znj": {
           "type": "szakaszolo",
-          "from": "",
-          "to": "",
+          "from": "w-sza-jgys",
+          "to": "w-sza-znjm",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
