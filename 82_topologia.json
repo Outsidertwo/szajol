@@ -3685,21 +3685,24 @@
           "element_id": "w-sza-str-a",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C"
+          "fazis": "C",
+          "oldal": "jobb"
         },
         "w-sza-str-b": {
           "connects": ["s-sza-str-b"],
           "element_id": "w-sza-str-b",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C"          
+          "fazis": "C",
+          "oldal": "jobb"          
         },
         "w-sza-str-c": {
           "connects": ["s-sza-str-c"],
           "element_id": "w-sza-str-c",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C"
+          "fazis": "C",
+          "oldal": "kozep"
         },
         "w-sza-tt-j": {
           "connects": ["s-sza-u6"],
@@ -3750,11 +3753,12 @@
           "oldal": "bal"
         },
         "w-sza-alallomas": {
-          "connects": ["s-sza-alj", "s-sza-alb"],
+          "connects": ["s-sza-albpj", "s-sza-albpb"],
           "element_id": "w-sza-alallomas",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "kozep"
+          "fazis": "C",
+          "oldal": "kozep"
         },
         "w-sza-r1": {
           "connects": ["s-sza-r1"],
@@ -3900,6 +3904,7 @@
           "from": "w-sza-alallomas",
           "to": "w-sza-alj",
           "state": "closed",
+          "oldal": "jobb",
           "graphics": {
             "element_id": "s-sza-albpj"
           }
@@ -3909,6 +3914,7 @@
           "from": "w-sza-alallomas",
           "to": "w-sza-alb",
           "state": "closed",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-albpb"
           }
@@ -3918,7 +3924,7 @@
           "from": "w-sza-bgys",
           "to": "w-sza-Ab",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-Ab"
           }
@@ -3938,7 +3944,7 @@
           "from": "w-sza-o",
           "to": "w-sza-ab",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "extra1",
           "graphics": {
             "element_id": "s-sza-ab"
           }
@@ -3948,7 +3954,7 @@
           "from": "w-sza-o",
           "to": "w-sza-aj1",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "extra1",
           "graphics": {
             "element_id": "s-sza-aj1"
           }
@@ -3958,7 +3964,7 @@
           "from": "w-sza-o",
           "to": "w-sza-aj2",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "extra1",
           "graphics": {
             "element_id": "s-sza-aj2"
           }
@@ -3968,7 +3974,7 @@
           "from": "w-sza-alb",
           "to": "w-sza-bgys",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-alb"
           }
@@ -3988,7 +3994,7 @@
           "from": "w-sza-bgys",
           "to": "w-sza-bpbm",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-bpb"
           }
@@ -4008,7 +4014,7 @@
           "from": "w-sza-bgys",
           "to": "w-sza-lbm",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-lb"
           }
@@ -4028,7 +4034,7 @@
           "from": "w-sza-bgys",
           "to": "w-sza-o",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-ob"
           }
@@ -4048,7 +4054,6 @@
           "from": "w-sza-aj2",
           "to": "w-sza-r1",
           "state": "open",
-          "oldal": "jobb",
           "graphics": {
             "element_id": "s-sza-r1"
           }
@@ -4078,7 +4083,7 @@
           "from": "w-sza-o",
           "to": "w-sza-str-c",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "kozep",
           "graphics": {
             "element_id": "s-sza-str-c"
           }
@@ -4088,7 +4093,7 @@
           "from": "w-sza-bpbm",
           "to": "w-sza-szo-b",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-u1"
           }
@@ -4108,7 +4113,7 @@
           "from": "w-sza-znbm",
           "to": "w-sza-tm-b",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-u3"
           }
@@ -4128,7 +4133,7 @@
           "from": "w-sza-lbm",
           "to": "w-sza-tt-b",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-u5"
           }
@@ -4148,7 +4153,7 @@
           "from": "w-sza-bgys",
           "to": "w-sza-znbm",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "bal",
           "graphics": {
             "element_id": "s-sza-znb"
           }
