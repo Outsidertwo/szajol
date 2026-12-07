@@ -139,7 +139,7 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "fazis": "C",
-          "oldal": "jobb"
+          "oldal": "extra1"
         },
         "w-sza-aj2": {
           "connects": ["s-sza-aj2", "s-sza-r1"],
@@ -147,7 +147,7 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "fazis": "C",
-          "oldal": "jobb"
+          "oldal": "extra1"
         },
         "w-sza-ab": {
           "connects": ["s-sza-ab"],
@@ -155,7 +155,7 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "fazis": "C",
-          "oldal": "bal"
+          "oldal": "extra1"
         },
         "w-sza-Aj": {
           "connects": ["s-sza-Aj"],
@@ -177,7 +177,7 @@
           "connects": ["s-sza-ob", "s-sza-oj", "s-sza-ab", "s-sza-aj1", "s-sza-aj2", "s-sza-str-c"],
           "element_id": "w-sza-o",
           "_info": "vezetek | csomopont | leagazas",
-          "type": "vezetek",
+          "type": "gyujtosin",
           "fazis": "C",
           "oldal": "kozep"
         },
