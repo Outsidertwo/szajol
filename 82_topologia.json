@@ -4247,7 +4247,7 @@
           "oldal": "bal"
         },
         "w-mi-str2": {
-          "connects": [],
+          "connects": ["s-mi-str2b2", "s-mi-str2j"],
           "element_id": "w-mi-str2",
           "_info": "vezetek | csomopont | vegpont",
           "type": "vezetek",
@@ -4379,7 +4379,7 @@
           "from": "w-mi-str2b",
           "to": "w-mi-str2",
           "state": "open",
-          "oldal": "bal",
+          "oldal": "kozep",
           "graphics": {
             "element_id": "s-mi-str2b2"
           }
@@ -4429,7 +4429,7 @@
           "from": "w-mi-mj",
           "to": "w-mi-str2",
           "state": "closed",
-          "oldal": "jobb",
+          "oldal": "kozep",
           "graphics": {
             "element_id": "s-mi-str2j"
           }
