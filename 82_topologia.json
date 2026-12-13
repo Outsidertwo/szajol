@@ -92,6 +92,12 @@
       "oldal": "kozep"  
     },
     {
+      "node": "w-sza-kitap",
+      "group": "w-sza-kitap",
+      "phase": "C",
+      "oldal": "kozep"  
+    },
+    {
       "node": "w-sza-alallomas",
       "group": "w-sza-alallomas",
       "phase": "A",
@@ -3776,7 +3782,7 @@
           "fazis": "C",
           "oldal": "kozep"
         },
-        "w_sza_kitap": {
+        "w-sza-kitap": {
           "connects": ["s-sza-albpj", "s-sza-albpb"],
           "element_id": "w-sza-kitap",
           "_info": "vezetek | csomopont | leagazas",
