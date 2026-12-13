@@ -1,0 +1,33 @@
+
+["w-sza-szo-j"]
+["w-mi-hb", "s-mi-hb1", "s-mi-hb2"]
+["w-sza-szo-b"]
+["w-mi-fh-b"]
+["w-mi-fh-j"]
+["w-mi-hj", "s-mi-hj1", "s-mi-hj2"]
+["w-sza-alallomas", "s-mi-albpb", "s-mi-albpj"]
+["w-mi-Aj", "s-mi-Aj"]
+["w-mi-o"]
+["w-mi-Ab", "s-mi-Ab"]
+["w-mi-str2b", "s-mi-str2b1"]
+["w-mi-mb", "s-mi-vb"]
+["w-mi-mj", "s-mi-vj"]
+["w-mi-str3"]
+["w-mi-str2", "s-mi-str2b2", "s-mi-str2j"]
+["w-mi-str1"]
+["w-szo-mi-mj"]
+["w-szo-mi-mb"]
+    ["s-mi-Fhj"]
+    ["s-mi-Fhb"]
+
+"w-sza-alallomas"-"s-mi-albpb"-"w-mi-fh-b"-"s-mi-Fhb"-"w-sza-szo-b"
+                               "w-mi-fh-b"-"s-mi-hb2"-"w-mi-hb"-"s-mi-hb1"-"w-mi-mb"-"s-mi-str1"-"w-mi-str1"
+                                                                           "w-mi-mb"-"s-mi-str2b1"-"w-mi-str2b"-"s-mi-str2b2"-"w-mi-str2"
+                                                                           "w-mi-mb"-"s-szo-u7"
+                                                                           "w-mi-mb"-"s-mi-vb"-"w-mi-o"-"s-mi-Ab"-"w-mi-Ab"
+                                                                                               "w-mi-o"-"s-mi-Aj"-"w-mi-Aj"
+                                                                                               "w-mi-o"-"s-mi-vj"-"w-mi-mj"-"s-szo-u8"
+                                                                                                                  "w-mi-mj"-"s-mi-str2j"-"w-mi-str2"
+                                                                                                                  "w-mi-mj"-"s-mi-hj1"-"w-mi-hj"-"s-mi-hj2"-"w-mi-fh-j"-"s-mi-Fhj"-"w-sza-szo-j"
+                                                                                                                                                            "w-mi-fh-j"-"s-mi-str3"-"w-mi-str3"
+                                                                                                                                                            "w-mi-fh-j"-"s-mi-albpj"-"w-sza-alallomas"

@@ -104,7 +104,7 @@
           "oldal": "bal"
         },
         "w-sza-alj": {
-          "connects": ["s-sza-albpj", "s-sza-alj"],
+          "connects": ["s-sza-alznj", "s-sza-alj"],
           "element_id": "w-sza-alj",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -112,7 +112,7 @@
           "oldal": "jobb"
         },
         "w-sza-alb": {
-          "connects": ["s-sza-albpb", "s-sza-alb"],
+          "connects": ["s-sza-alznb", "s-sza-alb"],
           "element_id": "w-sza-alb",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -265,22 +265,22 @@
 
 
       "switches": {
-        "s-sza-albpj": {
+        "s-sza-alznj": {
           "type": "szakaszolo",
           "from": "w-sza-alallomas",
           "to": "w-sza-alj",
           "state": "closed",
           "graphics": {
-            "element_id": "s-sza-albpj"
+            "element_id": "s-sza-alznj"
           }
         },
-        "s-sza-albpb": {
+        "s-sza-alznb": {
           "type": "szakaszolo",
           "from": "w-sza-alallomas",
           "to": "w-sza-alb",
           "state": "closed",
           "graphics": {
-            "element_id": "s-sza-albpb"
+            "element_id": "s-sza-alznb"
           }
         },
         "s-sza-Ab": {
