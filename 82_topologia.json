@@ -94,7 +94,7 @@
     {
       "node": "w-sza-alallomas",
       "group": "w-sza-alallomas",
-      "phase": "C",
+      "phase": "A",
       "oldal": "kozep" 
     }
   ],
@@ -3701,7 +3701,7 @@
           "element_id": "w-sza-str-a",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-str-b": {
@@ -3709,7 +3709,7 @@
           "element_id": "w-sza-str-b",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"          
         },
         "w-sza-str-c": {
@@ -3717,7 +3717,7 @@
           "element_id": "w-sza-str-c",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "kozep"
         },
         "w-sza-tt-j": {
@@ -3725,7 +3725,7 @@
           "element_id": "w-sza-tt-j",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-tt-b": {
@@ -3733,7 +3733,7 @@
           "element_id": "w-sza-tt-b",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-tm-j": {
@@ -3741,7 +3741,7 @@
           "element_id": "w-sza-tm-j",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-tm-b": {
@@ -3749,7 +3749,7 @@
           "element_id": "w-sza-tm-b",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-alj": {
@@ -3757,7 +3757,7 @@
           "element_id": "w-sza-alj",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-alb": {
@@ -3765,7 +3765,7 @@
           "element_id": "w-sza-alb",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-alallomas": {
@@ -3776,19 +3776,28 @@
           "fazis": "C",
           "oldal": "kozep"
         },
+        "w_sza_kitap": {
+          "connects": ["s-sza-albpj", "s-sza-albpb"],
+          "element_id": "w-sza-kitap",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "fazis": "C",
+          "oldal": "kozep"
+        },
+
         "w-sza-r1": {
           "connects": ["s-sza-r1"],
           "element_id": "w-sza-r1",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C"
+          "fazis": "A"
         },
         "w-sza-aj1": {
           "connects": ["s-sza-aj1"],
           "element_id": "w-sza-aj1",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "extra7"
         },
         "w-sza-aj2": {
@@ -3796,7 +3805,7 @@
           "element_id": "w-sza-aj2",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "extra8"
         },
         "w-sza-ab": {
@@ -3804,7 +3813,7 @@
           "element_id": "w-sza-ab",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "extra1"
         },
         "w-sza-Aj": {
@@ -3812,7 +3821,7 @@
           "element_id": "w-sza-Aj",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-Ab": {
@@ -3820,7 +3829,7 @@
           "element_id": "w-sza-Ab",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-o": {
@@ -3828,7 +3837,7 @@
           "element_id": "w-sza-o",
           "_info": "vezetek | csomopont | leagazas",
           "type": "gyujtosin",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "kozep"
         },
         "w-sza-jgys": {
@@ -3836,7 +3845,7 @@
           "element_id": "w-sza-jgys",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-bgys": {
@@ -3844,7 +3853,7 @@
           "element_id": "w-sza-bgys",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-znjm": {
@@ -3852,7 +3861,7 @@
           "element_id": "w-sza-znjm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-znbm": {
@@ -3860,7 +3869,7 @@
           "element_id": "w-sza-znbm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-ljm": {
@@ -3868,7 +3877,7 @@
           "element_id": "w-sza-ljm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-lbm": {
@@ -3876,7 +3885,7 @@
           "element_id": "w-sza-lbm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-bpjm": {
@@ -3884,7 +3893,7 @@
           "element_id": "w-sza-bpjm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         },
         "w-sza-bpbm": {
@@ -3892,23 +3901,23 @@
           "element_id": "w-sza-bpbm",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-szo-b": {
-          "connects": ["s-sza-u1"],
+          "connects": ["s-sza-u1", "s-mi-Fhb"],
           "element_id": "w-sza-szo-b",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "bal"
         },
         "w-sza-szo-j": {
-          "connects": ["s-sza-u2"],
+          "connects": ["s-sza-u2", "s-mi-Fhj"],
           "element_id": "w-sza-szo-j",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
-          "fazis": "C",
+          "fazis": "A",
           "oldal": "jobb"
         }
       },
@@ -4190,14 +4199,7 @@
     {
       "name": "MILLÉR",
       "nodes": {
-        "w-sza-alallomas": {
-          "connects": ["s-mi-albpb", "s-mi-albpj"],
-          "element_id": "w-sza-alallomas",
-          "_info": "vezetek | csomopont | leagazas",
-          "type": "vezetek",
-          "fazis": "C",
-          "oldal": "kozep"
-        },
+        
         "w-mi-fh-b": {
           "connects": ["s-mi-Fhb", "s-mi-hb2", "s-sza-albpb"],
           "element_id": "w-mi-fh-b",
@@ -4206,16 +4208,8 @@
           "fazis": "C",
           "oldal": "bal"
         },
-        "w-sza-szo-b": {
-          "connects": [],
-          "element_id": "w-sza-szo-b",
-          "_info": "vezetek | csomopont | vegpont",
-          "type": "vezetek",
-          "fazis": "C",
-          "oldal": "bal"
-        },
         "w-mi-hb": {
-          "connects": ["s-mi-hb1"],
+          "connects": ["s-mi-hb1","s-mi-hb2"],
           "element_id": "w-mi-hb",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4263,7 +4257,7 @@
           "oldal": "kozep"
         },
         "w-mi-Ab": {
-          "connects": [],
+          "connects": ["s-mi-Ab"],
           "element_id": "w-mi-Ab",
           "_info": "vezetek | csomopont | vegpont",
           "type": "vezetek",
@@ -4271,7 +4265,7 @@
           "oldal": "bal"
         },
         "w-mi-Aj": {
-          "connects": [],
+          "connects": ["s-mi-Aj"],
           "element_id": "w-mi-Aj",
           "_info": "vezetek | csomopont | vegpont",
           "type": "vezetek",
@@ -4279,7 +4273,7 @@
           "oldal": "jobb"
         },
         "w-mi-mj": {
-          "connects": ["s-szo-u8", "s-mi-str2j", "s-mi-hj1"],
+          "connects": ["s-szo-u8", "s-mi-str2j", "s-mi-hj1","s-mi-vj"],
           "element_id": "w-mi-mj",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4287,7 +4281,7 @@
           "oldal": "jobb"
         },
         "w-mi-hj": {
-          "connects": ["s-mi-hj2"],
+          "connects": ["s-mi-hj2","s-mi-hj1"],
           "element_id": "w-mi-hj",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4298,14 +4292,6 @@
           "connects": ["s-mi-Fhj", "s-mi-str3", "s-sza-albpj", "s-mi-hj2"],
           "element_id": "w-mi-fh-j",
           "_info": "vezetek | csomopont | leagazas",
-          "type": "vezetek",
-          "fazis": "C",
-          "oldal": "jobb"
-        },
-        "w-sza-szo-j": {
-          "connects": [],
-          "element_id": "w-sza-szo-j",
-          "_info": "vezetek | csomopont | vegpont",
           "type": "vezetek",
           "fazis": "C",
           "oldal": "jobb"
@@ -4324,7 +4310,7 @@
       "switches": {
         "s-sza-albpb": {
           "type": "szakaszolo",
-          "from": "w-sza-alallomas",
+          "from": "w-sza-kitap",
           "to": "w-mi-fh-b",
           "state": "closed",
           "oldal": "bal",
@@ -4334,8 +4320,8 @@
         },
         "s-mi-Fhb": {
           "type": "szakaszolo",
-          "from": "w-mi-fh-b",
-          "to": "w-sza-szo-b",
+          "from": "w-sza-szo-b",
+          "to": "w-mi-fh-b",
           "state": "open",
           "oldal": "bal",
           "graphics": {
@@ -4464,8 +4450,8 @@
         },
         "s-mi-Fhj": {
           "type": "szakaszolo",
-          "from": "w-mi-fh-j",
-          "to": "w-sza-szo-j",
+          "from": "w-sza-szo-j",
+          "to": "w-mi-fh-j",
           "state": "open",
           "oldal": "jobb",
           "graphics": {
@@ -4484,7 +4470,7 @@
         },
         "s-sza-albpj": {
           "type": "szakaszolo",
-          "from": "w-sza-alallomas",
+          "from": "w-sza-kitap",
           "to": "w-mi-fh-j",
           "state": "closed",
           "oldal": "jobb",
