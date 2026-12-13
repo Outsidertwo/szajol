@@ -4309,6 +4309,20 @@
           "type": "vezetek",
           "fazis": "C",
           "oldal": "jobb"
+        },
+        "w-mi-Fhj": {
+          "connects": ["s-mi-Fhj"],
+          "element_id": "w-mi-Fhj",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "oldal": "jobb"
+        },
+        "w-mi-Fhb": {
+          "connects": ["s-mi-Fhb"],
+          "element_id": "w-mi-Fhb",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "oldal": "bal"
         }
       },
 
