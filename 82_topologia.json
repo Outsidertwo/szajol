@@ -3783,7 +3783,7 @@
           "oldal": "kozep"
         },
         "w-sza-kitap": {
-          "connects": ["s-sza-albpj", "s-sza-albpb"],
+          "connects": ["s-mi-kij", "s-mi-kib"],
           "element_id": "w-sza-kitap",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4223,7 +4223,7 @@
           "oldal": "bal"
         },
         "w-mi-mb": {
-          "connects": ["s-mi-str1", "s-mi-str2b1", "s-szo-u7", "s-mi-vb"],
+          "connects": ["s-mi-str1", "s-mi-str2b1", "s-szo-u7", "s-mi-vb", "s-mi-hb1"],
           "element_id": "w-mi-mb",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4255,7 +4255,7 @@
           "oldal": "kozep"
         },
         "w-mi-o": {
-          "connects": ["s-mi-Ab", "s-mi-Aj", "s-mi-vj"],
+          "connects": ["s-mi-Ab", "s-mi-Aj", "s-mi-vj", "s-mi-vb"],
           "element_id": "w-mi-o",
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
@@ -4323,6 +4323,20 @@
           "_info": "vezetek | csomopont | leagazas",
           "type": "vezetek",
           "oldal": "bal"
+        },
+        "w-mi-kib": {
+          "connects": ["s-mi-kib", "s-sza-albpb"],
+          "element_id": "w-mi-kib",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "oldal": "bal"
+        },
+        "w-mi-kij": {
+          "connects": ["s-mi-kij", "s-sza-albpj"],
+          "element_id": "w-mi-kij",
+          "_info": "vezetek | csomopont | leagazas",
+          "type": "vezetek",
+          "oldal": "jobb"
         }
       },
 
@@ -4330,7 +4344,7 @@
       "switches": {
         "s-sza-albpb": {
           "type": "szakaszolo",
-          "from": "w-sza-kitap",
+          "from": "w-mi-kib",
           "to": "w-mi-fh-b",
           "state": "closed",
           "oldal": "bal",
@@ -4490,12 +4504,32 @@
         },
         "s-sza-albpj": {
           "type": "szakaszolo",
-          "from": "w-sza-kitap",
+          "from": "w-mi-kij",
           "to": "w-mi-fh-j",
           "state": "closed",
           "oldal": "jobb",
           "graphics": {
             "element_id": "s-mi-albpj"
+          }
+        },
+        "s-mi-kib": {
+          "type": "szakaszolo",
+          "from": "w-sza-kitap",
+          "to": "w-mi-kib",
+          "state": "closed",
+          "oldal": "bal",
+          "graphics": {
+            "element_id": "s-mi-kib"
+          }
+        },
+        "s-mi-kij": {
+          "type": "szakaszolo",
+          "from": "w-sza-kitap",
+          "to": "w-mi-kij",
+          "state": "closed",
+          "oldal": "jobb",
+          "graphics": {
+            "element_id": "s-mi-kij"
           }
         }
       }
