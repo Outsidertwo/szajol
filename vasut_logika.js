@@ -114,7 +114,10 @@ function epitesi_kapcsolasi_graf(nyers_json) {
                     group: sw_data.type, 
                     state: sw_data.state,
                     connected_segments: [],
-                    fazis: null 
+                    fazis: null,
+                    // Forgókapcsoló tengelye (opcionális, harmadik kivezetés): a kapcsoló mellett
+                    // álló, saját w_ csoport, ami csak zárt és feszültséget kapó kapcsolónál él.
+                    tengely: [].concat(sw_data.tengely || [])
                 };
 
                 if (Logikai_Adatmodell_Graf.segments[from_segment_id]) {
@@ -211,6 +214,17 @@ function szamol_feszultsegi_allapotok() {
                         queue.push(next_segment_id); 
                     }
                 }
+
+                // Tengely: a zárt, feszültséget kapó kapcsoló tengelye is feszültség alatt van,
+                // és ugyanazt a fázist kapja, mint maga a kapcsoló. A tengely nem kerül a sorba,
+                // mert nem vezet tovább, csak a kapcsolóhoz tartozik.
+                kapcsolo.tengely.forEach(tengely_id => {
+                    const tengely = Logikai_Adatmodell_Graf.segments[tengely_id];
+                    if (tengely) {
+                        tengely.state = 'energized';
+                        tengely.fazis = kapcsolo.fazis;
+                    }
+                });
             } else if (Kapcsolo_Allapotok[kapcsolo_id] === "open") {
                 kapcsolo.state = 'open'; 
                 kapcsolo.fazis = propagation_fazis;
