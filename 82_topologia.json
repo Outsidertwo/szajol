@@ -4539,6 +4539,12 @@
     {
       "name": "Delta",
       "nodes": {
+            "w_tt_kitap": {
+                  "connects": ["s_tt_u1", "s_tt_u2"],
+                  "element_id": "w_tt_kitap",
+                  "_info": "vezetek | csomopont | betaplalas",
+                  "type": "feed"
+            },
             "w_sza_tt_j": {
                 "connects": ["s_sza_u6", "s_sza_fh1j"],
                 "element_id": "w_sza_tt_j",
@@ -4576,14 +4582,16 @@
                 "element_id": "w_sza2_fhb",
                 "_info": "vezetek | csomopont | leagazas",
                 "type": "vezetek",
-                "fazis": "B"
+                "fazis": "B",
+                "oldal": "bal"
             },
             "w_sza2_fhj": {
                 "connects": ["s_sza_fh2j", "s_tt_u2"],
                 "element_id": "w_sza2_fhj",
                 "_info": "vezetek | csomopont | leagazas",
                 "type": "vezetek",
-                "fazis": "B"
+                "fazis": "B",
+                "oldal": "jobb"
             },
             "w_sza_fhb": {
                 "connects": ["s_sza_fh1b", "s_sza_fh2b"],
@@ -4628,22 +4636,22 @@
                 "connects": ["s_stry"],
                 "element_id": "w_stry",
                 "_info": "vezetek | csomopont | leagazas",
-                "type": "vezetek",
-                "fazis": "C"
+                "type": "vezetek"
             },
             "w_strx": {
                 "connects": ["s_strx"],
                 "element_id": "w_strx",
                 "_info": "vezetek | csomopont | leagazas",
                 "type": "vezetek",
-                "fazis": "C"
+                "oldal": "jobb"
             },
             "w_sza_u8": {
                 "connects": ["s_sza_u8"],
                 "element_id": "w_sza_u8",
                 "_info": "vezetek | csomopont | leagazas",
                 "type": "vezetek",
-                "fazis": "C"
+                "fazis": "C",
+                "oldal": "jobb"
             }
     },
 
@@ -4757,6 +4765,7 @@
                 "from": "w_tt_kitap",
                 "to": "w_sza2_fhj",
                 "state": "closed",
+                "oldal": "jobb",
                 "graphics": {
                 "element_id": "s_tt_u2"
                 }
@@ -4766,6 +4775,7 @@
                 "from": "w_tt_kitap",
                 "to": "w_sza2_fhb",
                 "state": "closed",
+                "oldal": "bal",
                 "graphics": {
                 "element_id": "s_tt_u1"
                 }
