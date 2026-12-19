@@ -25,15 +25,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="2.828427"
-     inkscape:cx="5074.1985"
-     inkscape:cy="683.59551"
+     inkscape:zoom="0.99999996"
+     inkscape:cx="4808.0002"
+     inkscape:cy="758.50003"
      inkscape:window-width="2560"
      inkscape:window-height="1417"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="w_g5" />
+     inkscape:current-layer="layer1" />
   <defs
      id="defs1">
     <rect
@@ -1436,6 +1436,96 @@
          transform="translate(0,2.5000001e-5)"
          id="path68-86-2-49-6-9-2" />
     </clipPath>
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-4" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-5" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-2" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-22" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-8" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-43" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-1" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-7" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-50" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-86" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-6" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-60" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-63" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-59" />
+    <rect
+       x="5463.1069"
+       y="1015.4053"
+       width="117.37973"
+       height="41.012192"
+       id="rect64-61" />
   </defs>
   <g
      id="layer1">
@@ -4237,7 +4327,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.2223px;font-family:Miso;-inkscape-font-specification:'Miso, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2-1-14-4-9-6-4);display:inline;fill:#000000;stroke:#000000;stroke-width:0.31196;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1"><tspan
          x="25248.246"
          y="3362.2803"
-         id="tspan1">Millér</tspan></text>
+         id="tspan43">Millér</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:4.58579px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;fill:#000000;stroke:#ff0000;stroke-width:0.00999995;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none"
@@ -9743,7 +9833,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.2223px;font-family:Miso;-inkscape-font-specification:'Miso, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2-1-14-4-9-6);display:inline;fill:#000000;stroke:#000000;stroke-width:0.31196;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1"><tspan
          x="25247.263"
          y="3362.2803"
-         id="tspan42">Szajol</tspan></text>
+         id="tspan44">Szajol</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82203px;font-family:Arial;-inkscape-font-specification:'Arial, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:inline;fill:#000000;stroke:#000000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1;stroke-dasharray:none"
@@ -11510,18 +11600,90 @@
        xml:space="preserve"
        transform="scale(0.26458333)"
        id="text63"
-       style="font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect63);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
-         x="5477.1131"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect63);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5469.615"
          y="497.85806"
-         id="tspan43">strx</tspan></text>
+         id="tspan47">STRX</tspan></text>
     <text
        xml:space="preserve"
-       transform="scale(0.26458333)"
+       transform="matrix(0.26458333,0,0,0.26458333,-8.8255852,0)"
        id="text64"
-       style="font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
-         x="5510.3465"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5502.9711"
          y="1031.0182"
-         id="tspan44">stry</tspan></text>
+         id="tspan48">STRY</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-178.89585,3.9879395)"
+       id="text64-7"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-5);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5504.8118"
+         y="1031.0182"
+         id="tspan51">FBpb</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-179.52423,75.954609)"
+       id="text64-6"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-2);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5507.1856"
+         y="1031.0182"
+         id="tspan52">FBpj</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-143.97084,4.0085174)"
+       id="text64-68"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-22);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5505.5988"
+         y="1031.0182"
+         id="tspan53">FLöb</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-144.59847,75.974517)"
+       id="text64-2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-8);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5507.9727"
+         y="1031.0182"
+         id="tspan54">FLöj</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-50.308645,-12.945398)"
+       id="text64-23"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-43);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5512.7161"
+         y="1031.0182"
+         id="tspan55">Ü7</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-6.38751,-181.74957)"
+       id="text64-87"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-1);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5512.7161"
+         y="1031.0182"
+         id="tspan56">Ü8</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-50.308345,-151.0579)"
+       id="text64-3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-7);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5512.7161"
+         y="1031.0182"
+         id="tspan57">Ü9</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-58.245839,-100.78707)"
+       id="text64-86"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-50);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5505.2095"
+         y="1031.0182"
+         id="tspan58">FhZn</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-58.348387,-63.7454)"
+       id="text64-0"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:condensed;font-size:17.3321px;font-family:Arial;-inkscape-font-specification:'Arial, Condensed';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64-86);display:inline;fill:#000000;stroke:#4d4d4d;stroke-width:0.944882;stroke-linecap:square;stroke-miterlimit:1.5;paint-order:stroke fill markers"><tspan
+         x="5505.5988"
+         y="1031.0182"
+         id="tspan59">FhLö</tspan></text>
   </g>
   <metadata
      id="metadata1">
